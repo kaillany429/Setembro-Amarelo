@@ -1,0 +1,412 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ------------------ Pagina Inicial -------------------- */
+
+#home {
+    background-image: url("Imagem\ do\ WhatsApp\ de\ 2025-09-21\ à\(s\)\ 19.11.48_d39de6a3.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+#home #titulo {
+    color: #ff960d;
+    padding: 30px;
+    padding-left: 20vw;
+    font-size: 80px;
+}
+
+#home #titulo h2 {
+    font-family: "Imperial Script", cursive;
+    font-style: normal;
+    font-size: 240px;
+    padding-left: 40vh;
+    color: #ffcc00;
+    margin-top: -80px;
+}
+
+#home button {
+    font-size: 40px;
+    font-weight: 700;
+    color: #7f4609;
+    background: linear-gradient(90deg, #ffd734 0%, #ffb845 49%, #ff8934 100%);
+    padding: 35px 50px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background 1s ease, transform 0.5s ease;
+}
+
+#home button:hover {
+    background: linear-gradient(90deg, #ff8934 0%, #ffb845 49%, #ffd734 100%);
+    transform: scale(1.15);
+}
+
+
+#home p {
+    font-weight: 700;
+    color: #ffcc00;
+    padding-left: 10px;
+    margin-top: 40px;
+}
+
+.conteudohome {
+    margin-left: 50vh;
+    margin-top: 45vh;
+    display: flex;
+    font-size: 50px;
+}
+
+/* ------------------ Pagina1 Como Surgiu? -------------------- */
+
+#pagina1 {
+    background-image: url("Setembro\ Amarelo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+#pagina1 h2,
+h3,
+p {
+    margin-left: 90px;
+    margin-right: 90px;
+}
+
+#titulo1 h2 {
+    margin-left: 26vw;
+    font-size: 100px;
+    padding-top: 2vh;
+}
+
+#titulo1 h3 {
+    margin-left: 32vw;
+    font-size: 100px;
+    color: #ffb800;
+}
+
+.galeria {
+    margin: 2em;
+    display: flex;
+    height: 35em;
+    gap: 0.1em;
+}
+
+
+.galeria div {
+    flex: 1;
+    background-size: cover;
+    background-position: center center;
+    transition: all 1s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.galeria div:hover {
+    flex: 3;
+}
+
+.galeria:hover div:not(:hover) {
+    filter: opacity(20%);
+}
+
+#pagina1 p {
+    background-color: #ffffff;
+    border-radius: 60px;
+    padding: 30px;
+    font-size: 27px;
+    border: 3px solid black;
+}
+
+/* ------------------ Pagina2 O que Conquistamos? -------------------- */
+
+#pagina2 {
+    background-image: url("Setembro\ Amarelo\ \(1\).png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+#pagina2 h2 {
+    margin-right: 1500px;
+    font-size: 65px;
+    padding-top: 6vh;
+    color: black;
+    font-size: 100px;
+}
+
+#pagina2 h3 {
+    background-color: #ffffff;
+    border-radius: 60px;
+    padding: 60px;
+    font-size: 30px;
+    border: 3px solid black;
+    margin-right: 1600px;
+    margin-top: 200PX;
+}
+
+/* ------------------ Pagina3 Vidas Salvas -------------------- */
+
+#pagina3 {
+    background-image: url("Setembro\ Amarelo\ \(2\).png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+#pagina3 h2 {
+    margin-left: 15vw;
+    margin-right: 30vw;
+    padding-top: 45px;
+    font-size: 90px;
+    padding-top: 50px;
+}
+
+
+#tres {
+    background-image: url(./fundos/Dados\ Fundo.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 750px;
+}
+
+#tres .secao .caixa .contador-item {
+    background-color: #fbb03b;
+    justify-content: center;
+    width: 600px;
+    height: 500px;
+    text-align: center;
+    border-radius: 40px;
+    margin-right: 150px;
+    margin-top: 150px;
+}
+
+#tres .secao .caixa .contador-iitem {
+    background-color: #ffde59;
+    justify-content: center;
+    width: 600px;
+    height: 500px;
+    text-align: center;
+    margin-left: 90px;
+    border-radius: 40px;
+    margin-top: 150px;
+}
+
+.contador {
+    font-size: 6em;
+    color: #000000;
+    margin-top: 80px;
+}
+
+.contador-item p,
+.contador-iitem p {
+    color: #000000;
+    font-size: 50px;
+    font-family: "poppins", sans-serif;
+}
+
+#tres h2 {
+    font-size: 5em;
+    text-align: center;
+    font-family: Catilde;
+    color: #9c65cf;
+}
+
+#tres .secao {
+    height: 500px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+#tres .secao h3 {
+    font-size: 3em;
+    text-align: center;
+    font-family: "League Spartan", sans-serif;
+}
+
+#tres .secao .caixa {
+    width: 90%;
+    display: flex;
+    margin-left: 10px;
+    height: 100%;
+    margin-top: 5%;
+    text-align: center;
+}
+
+#tres .secao .caixa div h3 {
+    color: #000000;
+    font-size: 7em;
+    text-align: center;
+    font-family: fonte;
+}
+
+
+
+
+
+
+
+/* ------------------ Pagina4 Como ajudar? -------------------- */
+
+
+#pagina4 {
+    background-image: url("Setembro\ Amarelo\ \(3\).png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+#pagina4 h2 {
+    font-size: 100px;
+    text-align: center;
+    color: #ffcc00;
+    background-color: #000000;
+    margin-left: 620px;
+    margin-right: 620px;
+}
+
+#titulo4 {
+    padding-top: 60px;
+}
+
+#caixa {
+    background-color: #ffcc00;
+    font-size: 35px;
+    padding: 30px;
+    margin-top: 70px;
+    margin-left: 500px;
+    margin-right: 500px;
+    border-radius: 30px;
+}
+
+#caixa img {
+    height: 200px;
+
+}
+
+/* ------------------ Pagina5 Relatos -------------------- */
+h2{
+    font-size: 100px;
+    color:#ffcc00 ;
+    text-align: center;
+}
+
+h3{
+    font-size: 60px;
+}
+#pagina5 {
+    background-image: url("Setembro\ Amarelo\ \(5\).png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.carousel-container {
+    width: 2000px;
+    background: #fff;
+    padding: 100px;
+    border-radius: 60px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    margin-left: 350px;
+    margin-top: 150px;
+    height: 900px;
+    border: 3px solid black;
+}
+
+.carousel {
+    display: flex;
+    overflow: hidden;
+    /* esconde o que passar da tela */
+    width: 100%;
+}
+
+.relatos {
+    display: flex;
+    width: 95%;
+    /* 2 grupos de 3 relatos = 6 relatos */
+    transition: transform 0.5s ease-in-out;
+}
+
+
+.relato {
+    flex: 0 0 33.33%;
+    /* 3 por vez */
+    box-sizing: border-box;
+    padding: 10px;
+    text-align: center;
+
+}
+
+.relato img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.relato p {
+    font-size: 20px;
+    margin-top: 10px;
+    text-align: justify;
+}
+
+.arrow {
+    font-size: 2rem;
+    cursor: pointer;
+    user-select: none;
+    padding: 10px;
+    background: #ffd359;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.arrow.left {
+    left: -20px;
+}
+
+.arrow.right {
+    right: -20px;
+}
+
+/* ------------------ Pagina6 Mensagem Positiva -------------------- */
+
+#pagina6 {
+    background-image: url("mensagem\ positiva.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+#pagina6 h2 {
+    font-size: 100px;
+    color: #ffffff;
+    padding-top: 20vh;
+    margin-left: 300px;
+    margin-right: 110vh;
+    text-shadow: 0.1em 0.1em 0.1em #232323;
+}
+
+#pagina6 p {
+    font-size: 30px;
+    color: #f3f3f3;
+    text-shadow: 0.1em 0.1em 0.1em #232323;
+    margin-left: 294px;
+    margin-right: 1850px;
+}
+
+/* ------------------ footer -------------------- */
+
+footer {
+    background-color: #ffd700;
+    padding: 20px;
+    font-size: 30px;
+
+}
